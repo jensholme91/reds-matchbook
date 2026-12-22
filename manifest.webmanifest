@@ -1,0 +1,11 @@
+{
+  "name": "Reds Matchbook",
+  "short_name": "Matchbook",
+  "description": "Liverpool kampnoter og spillervurderinger, også offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f0e7",
+  "theme_color": "#8d1024",
+  "lang": "da"
+}
